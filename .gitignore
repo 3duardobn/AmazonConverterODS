@@ -1,0 +1,16 @@
+# Ignore tudo por padrão
+*
+
+# Permita que diretórios sejam pesquisados por arquivos rastreados
+!*/
+
+# Ignore explicitamente pastas que não devem ser escaneadas
+.venv/
+.git/
+
+# Não ignore estes arquivos específicos
+!.gitignore
+!amazon_converter.py
+!requirements.txt
+!README.md
+!LICENSE
